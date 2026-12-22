@@ -4,7 +4,7 @@
 
 static ipc_shared_t ipc_shared __attribute__((section(".ipc_shared"), aligned(32), used));
 
-/* These pointers are private to each image. Only the indices and slots are shared. */
+/* Each image has a set of pointers. */
 typedef struct {
     ipc_indices_t *indices;
     ipc_slot_t *slots;

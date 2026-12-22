@@ -5,6 +5,8 @@
 #include <stddef.h>
 #include <stdatomic.h>
 
+
+// based on the memory map
 enum {
     IPC_METADATA_BYTES = 1024,
     IPC_INBOUND_BYTES = 20 * 1024,
@@ -21,7 +23,7 @@ typedef struct {
     _Atomic uint32_t tail;
 } ipc_indices_t;
 
-/* Network perspective. Only offsets and values cross the core boundary. */
+/* Network perspective net -> M4 -> M7 is inbound. M7 -> M4 -> net is outbound */
 typedef struct {
     ipc_indices_t inbound;
     ipc_indices_t outbound;
@@ -30,6 +32,7 @@ typedef struct {
     ipc_slot_t outbound_slots[IPC_OUTBOUND_BYTES / sizeof(ipc_slot_t)];
 } ipc_shared_t;
 
+// static checks as the .ld script and the headers ought to be aligned on queue size
 _Static_assert(sizeof(ipc_slot_t) == 256, "IPC slot ABI changed");
 _Static_assert(sizeof(ipc_indices_t) == 8, "IPC index ABI changed");
 _Static_assert(__atomic_always_lock_free(sizeof(uint32_t), 0), "IPC requires lock-free indices");
