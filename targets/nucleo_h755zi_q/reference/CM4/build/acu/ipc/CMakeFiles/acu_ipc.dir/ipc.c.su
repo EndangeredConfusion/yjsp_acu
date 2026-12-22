@@ -1,0 +1,3 @@
+/Users/kaeshev/YJSP/acu1/acu/interfaces/ipc/ipc.c:35:6:ipc_reset	40	static
+/Users/kaeshev/YJSP/acu1/acu/interfaces/ipc/ipc.c:43:14:ipc_send	64	static,ignoring_inline_asm
+/Users/kaeshev/YJSP/acu1/acu/interfaces/ipc/ipc.c:72:14:ipc_receive	72	static,ignoring_inline_asm

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/Common" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/adv7533" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/ampire480272" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/ampire640480" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/cs42l51" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/es_wifi" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/exc7200" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/exc80w32" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/ft5336" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/ft6x06" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/gt911" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/is42s16800j" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/is42s32800g" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/is42s32800j" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/lan8742" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/m24lr64" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/mfxstm32l152" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/mt25tl01g" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/mt48lc4m32b2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/mx25lm51245g" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/mx_wifi" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/nt35510" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/otm8009a" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/ov5640" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/ov9655" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/rk043fn48h" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/rk070er9427" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/s5k5cag" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/s70kl1281" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/st7735" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/stmpe811" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/ts3510" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/Components/wm8994" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/STM32H735G-DK" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/STM32H743I-EVAL" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/STM32H745I-DISCO" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/STM32H747I-DISCO" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/STM32H747I-EVAL" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/STM32H750B-DK" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/STM32H7B3I-DK" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/STM32H7B3I-EVAL" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/BSP/STM32H7xx_Nucleo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/CMSIS/Device/ST/STM32H7xx" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Drivers/STM32H7xx_HAL_Driver" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Middlewares/ST/STM32_USB_Device_Library" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Middlewares/ST/STM32_USB_Host_Library" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Middlewares/Third_Party/FatFs" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Middlewares/Third_Party/FreeRTOS" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Middlewares/Third_Party/LibJPEG" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Middlewares/Third_Party/LwIP" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/third_party/STM32CubeH7/Middlewares/Third_Party/mbedTLS" vcs="Git" />
+  </component>
+</project>

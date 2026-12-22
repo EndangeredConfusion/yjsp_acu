@@ -1,0 +1,2 @@
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/LWIP/App/lwip.c:63:6:MX_LWIP_Init	24	static
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/LWIP/App/lwip.c:128:13:ethernet_link_status_updated	16	static

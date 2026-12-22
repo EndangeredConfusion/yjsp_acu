@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/cmake_install.cmake",
+		"/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/acu/ipc/cmake_install.cmake",
+		"/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/acu/reference/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,12 @@
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/CMakeFiles/reference_CM4.dir
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/CMakeFiles/STM32_Drivers.dir
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/CMakeFiles/FreeRTOS.dir
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/CMakeFiles/LwIP.dir
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/CMakeFiles/edit_cache.dir
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/CMakeFiles/rebuild_cache.dir
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/acu/ipc/CMakeFiles/acu_ipc.dir
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/acu/ipc/CMakeFiles/edit_cache.dir
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/acu/ipc/CMakeFiles/rebuild_cache.dir
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/acu/reference/CMakeFiles/app_reference.dir
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/acu/reference/CMakeFiles/edit_cache.dir
+/Users/kaeshev/YJSP/acu1/acu/targets/nucleo_h755zi_q/reference/CM4/build/acu/reference/CMakeFiles/rebuild_cache.dir
