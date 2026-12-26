@@ -34,7 +34,7 @@ target_include_directories(app_reference PUBLIC
 
 target_link_libraries(app_reference
         PRIVATE
-        acu_ipc
+        acu_ipc_headers
         stm32cubemx
 )
 

@@ -67,6 +67,7 @@ add_subdirectory(
 )
 
 include("${CMAKE_CURRENT_LIST_DIR}/../application.cmake")
+target_link_libraries(${CMAKE_PROJECT_NAME} acu_ipc)
 
 # Remove wrong libob.a library dependency when using cpp files
 list(REMOVE_ITEM CMAKE_C_IMPLICIT_LINK_LIBRARIES ob)
